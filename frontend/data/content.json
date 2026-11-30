@@ -1,0 +1,163 @@
+{
+  "quienes-somos": {
+    "label": "Quiénes somos",
+    "eyebrow": "Somos BEI",
+    "title": "Aprende inglés de manera efectiva",
+    "intro": "Estamos adaptándonos a tus necesidades!",
+    "accreditation": "BEI Está Acreditado Como Una Institución Especializada En El Desarrollo De La Enseñanza Del Idioma Inglés. Desde Hace más de 20 años, en el barrio Villa crespo que nos destacamos en el excelente nivel académico y nos aseguramos de lograr altos estándares educativos. Entendiendo que el idioma Inglés es el más hablado en el mundo.",
+    "email": "britishenglishinstitute@hotmail.com",
+    "emailCta": "Envianos un mail con tu consulta",
+    "paragraphs": [
+      "Ofrecemos un excelente material bibliográfico y un sistema de aprendizaje audiovisual actualizado. Nos encanta que puedas disfrutar de los clásicos de la literatura, así como también de los temas de la actualidad, adaptando cada tema a tu interés e incentivar tu nivel de inglés.",
+      "Entendemos que el idioma inglés se ha convertido en una herramienta fundamental para la comunicación con el mundo o bien para acceder a un puesto laboral, por eso nos comprometemos a continuar trabajando con la excelencia del nivel educativo, que siempre nos ha caracterizado."
+    ],
+    "spaces": {
+      "title": "Nuestros espacios transmiten",
+      "intro": "Un entorno cuidado para aprender, participar y compartir.",
+      "cards": [
+        {
+          "icon": "👥",
+          "title": "Grupos limitados",
+          "text": "Aulas organizadas para favorecer el trabajo personalizado y la interacción grupal."
+        },
+        {
+          "icon": "🪑",
+          "title": "Mesas amplias y funcionales",
+          "text": "Mesas amplias y funcionales permiten la interacción entre docente y alumno."
+        },
+        {
+          "icon": "🎧",
+          "title": "Recursos audiovisuales",
+          "text": "Usamos recursos audiovisuales para acompañar las actividades didácticas."
+        },
+        {
+          "icon": "📽️",
+          "title": "Aulas equipadas y espaciosas",
+          "text": "Pantalla de proyección y material bibliográfico actualizado."
+        },
+        {
+          "icon": "✨",
+          "title": "Ambiente confortable y climatizado",
+          "text": "Nuestras instalaciones están impecables, con mobiliario en impecables condiciones y espacios confortables y equipados."
+        }
+      ]
+    }
+  },
+  "cursos": {
+    "label": "Cursos",
+    "eyebrow": "Cursos para cada etapa",
+    "title": "Cursos de inglés",
+    "duration": "Marzo a diciembre",
+    "intro": "En BEI ofrecemos cursos para distintas edades y niveles. Aprendemos con libros, gramática, audio, video y mucha práctica de conversación.",
+    "paragraphs": [
+      "Con adolescentes leemos literatura en inglés y ganamos fluidez conversando sobre situaciones cotidianas.",
+      "Antes de asignarte un nivel, conversamos y hacemos una evaluación para encontrar el grupo que mejor se adapte a vos.",
+      "Estamos para guiarlo, brindando nuestras mayores ventajas en el área."
+    ],
+    "groups": [
+      {
+        "title": "Kids",
+        "items": ["Starters", "Kids 1", "Kids 2", "Kids 3"]
+      },
+      {
+        "title": "Adolescentes",
+        "items": ["1st. Adolescents", "2nd. Adolescents", "3rd. Adolescents", "4th. Adolescents", "5th. Adolescents / Adults", "6th. Adolescents / Adults"]
+      },
+      {
+        "title": "Adults",
+        "items": ["Adults Initial", "Beginners", "Intermediate", "Advanced"]
+      },
+      {
+        "title": "Cambridge",
+        "items": ["F.C.E.", "C.A.E.", "Proficiency", "Examen Internacional CAMBRIDGE"]
+      },
+      {
+        "title": "Recursos y acompañamiento",
+        "items": ["Booklets Propios", "Exámenes finales certificados", "Aulas virtuales", "Clases de apoyo", "Ambiente confortable", "Juegos de roles", "Aprendizaje dinámico", "Material didáctico", "Clases de apoyo GRATUITAS", "Seguimiento personalizado", "Coffee Break"]
+      }
+    ],
+    "note": "Escribinos para conocer las vacantes y encontrar el nivel que mejor se adapte a vos."
+  },
+  "recursos": {
+    "label": "Recursos",
+    "eyebrow": "Aprendemos en clase y en casa",
+    "title": "Material para aprender y practicar",
+    "intro": "Elegimos libros y recursos para que practiques inglés en clase y también en casa.",
+    "paragraphs": [
+      "Combinamos gramática, lecturas, audio y video para acompañar cada nivel y ayudarte a seguir avanzando."
+    ],
+    "groups": [
+      {
+        "title": "Materiales que usamos en clase",
+        "items": ["Gramática, audio y video", "Booklets y libros propios con material de ediciones recientes", "Readers (novelas y cuentos) adaptados al vocabulario aprendido", "Material actualizado para la preparación de exámenes Cambridge", "Recursos didácticos y plataforma Edmodo"]
+      }
+    ]
+  },
+  "metodologia": {
+    "label": "Metodología",
+    "eyebrow": "Clases interactivas y participativas",
+    "title": "Así aprendemos en BEI",
+    "intro": "Aprender un idioma no es solo estudiar reglas. Es escuchar, hablar, practicar, equivocarse, volver a intentarlo y, sobre todo, ganar confianza para comunicarse.",
+    "paragraphs": [
+      "En BEI combinamos clases participativas, recursos audiovisuales, actividades prácticas y proyectos para que cada alumno pueda aprender el idioma de una manera dinámica y significativa."
+    ],
+    "methodology": {
+      "groupSize": "Trabajamos con grupos limitados de 10 personas por aula, favoreciendo el trabajo personalizado y la interacción grupal.",
+      "blocks": [
+        { "icon": "🗣️", "title": "Hablar y participar", "text": "Clases interactivas donde el alumno tiene un papel activo." },
+        { "icon": "🎧", "title": "Escuchar y comprender", "text": "Recursos audiovisuales y actividades para acercarnos al idioma real." },
+        { "icon": "🤝", "title": "Aprender juntos", "text": "Actividades individuales y grupales que favorecen la colaboración." },
+        { "icon": "🎨", "title": "Crear y expresarse", "text": "Proyectos, narraciones, lecturas y actividades de expresión oral." },
+        { "icon": "💻", "title": "Aprender con recursos digitales", "text": "Imágenes, presentaciones y herramientas tecnológicas como apoyo al aprendizaje." },
+        { "icon": "🌎", "title": "Usar el idioma en situaciones reales", "text": "Experiencias y actividades vinculadas con el uso práctico del idioma." }
+      ],
+      "steps": [
+        { "title": "Aprendemos", "text": "Incorporamos nuevos contenidos mediante explicaciones, imágenes, recursos audiovisuales, lecturas y actividades dinámicas." },
+        { "title": "Practicamos", "text": "Llevamos lo aprendido a la práctica mediante actividades individuales y grupales, proyectos, conversaciones y ejercicios." },
+        { "title": "Comunicamos", "text": "Ponemos el idioma en acción a través de situaciones reales, expresión oral y experiencias vinculadas con el uso cotidiano de la lengua." }
+      ],
+      "evaluation": [
+        { "icon": "📚", "title": "Evaluación", "text": "Seguimiento del aprendizaje mediante evaluaciones periódicas y exámenes escritos y orales." },
+        { "icon": "📈", "title": "Seguimiento personalizado", "text": "Registramos los resultados y la evolución de cada alumno para detectar dificultades y necesidades de refuerzo." },
+        { "icon": "🤝", "title": "Workshop", "text": "Un espacio gratuito de recuperación y apoyo académico, con un encuentro semanal de una hora y media." }
+      ],
+      "closing": "Cada alumno tiene su propio ritmo. Nuestro objetivo es acompañarlo para que pueda avanzar con confianza."
+    }
+  },
+  "contactenos": {
+    "label": "Contáctenos",
+    "eyebrow": "Estamos para ayudarte",
+    "title": "Hablemos de tu próximo curso",
+    "intro": "Contanos qué estás buscando y te orientamos sobre cursos, niveles y horarios.",
+    "paragraphs": [
+      "Compartimos novedades, actividades y momentos de nuestras clases en Instagram y Facebook. También podés escribirnos por WhatsApp."
+    ],
+    "contact": {
+      "phone": "11 6562 9333",
+      "email": "britishenglishinstitute@hotmail.com",
+      "address": "Raúl Scalabrini Ortíz 147, C1414 DNB, Buenos Aires"
+    }
+  },
+  "horarios": {
+    "label": "Horarios",
+    "eyebrow": "Horarios 2027",
+    "title": "Horarios BEI 2027",
+    "intro": "Consultá los días y horarios de nuestros cursos para el ciclo 2027.",
+    "schedule": [
+      { "course": "Starters", "times": "Lunes y miércoles: 18:00 y 19:00" },
+      { "course": "Kids 1", "times": "Lunes y miércoles: 18:00; martes y jueves: 18:00" },
+      { "course": "Kids 2", "times": "Lunes y miércoles: 16:00; martes y jueves: 16:00, 17:00 y 18:00" },
+      { "course": "Kids 3", "times": "Lunes y miércoles: 17:00 y 19:00" },
+      { "course": "1st Adolescents", "times": "Lunes y miércoles: 16:00 y 17:00; martes y jueves: 16:00, 18:00 y 19:00" },
+      { "course": "2nd Adolescents", "times": "Martes y jueves: 17:00 y 19:00" },
+      { "course": "3rd Adolescents", "times": "Lunes y miércoles: 17:00 y 18:00; martes y jueves: 17:00 y 19:00" },
+      { "course": "4th Adolescents", "times": "Lunes y miércoles: 16:00 y 17:00; martes y jueves: 17:00 y 18:00" },
+      { "course": "5th Adolescents / Adults", "times": "Lunes y miércoles: 19:00; martes y jueves: 19:00; Sample Test virtual: viernes 19:00" },
+      { "course": "6th Adolescents / Adults", "times": "Martes y jueves: 16:00; Sample Test virtual: viernes 18:00" },
+      { "course": "FCE", "times": "Lunes: 19:00; Sample Test virtual: viernes 18:00" },
+      { "course": "Seniors / Adultos", "times": "Clases online una vez por semana, de 1 hora y 30 minutos. El día depende del nivel." },
+      { "course": "Workshop", "times": "Taller de recuperación de clases: miércoles a las 19:00" }
+    ],
+    "note": "Los horarios pueden cambiar; escribinos para confirmar los días, turnos y vacantes."
+  }
+}

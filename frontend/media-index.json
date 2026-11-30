@@ -1,0 +1,45 @@
+{
+  "images": {
+    "inicio": [],
+    "cursos": [
+      "CURSOS 2.jpg",
+      "CURSOS ADOLESCENTS.jpg",
+      "CURSOS5.jpeg",
+      "CURSOS6.jpeg",
+      "cursos 3.jpg",
+      "cursos2.jpg"
+    ],
+    "metodologia": [
+      "metodologia1.jpg",
+      "metodologia2.jpg",
+      "metodologia3.jpg",
+      "metodologia4.jpg",
+      "metodologia5.jpg",
+      "metodologia6.jpg",
+      "metodologia7.jpg"
+    ],
+    "eventos": [
+      "instalaciones.jpg",
+      "instalaciones1.jpg",
+      "instalaciones10.jpg",
+      "instalaciones2.jpg",
+      "instalaciones3.jpg",
+      "instalaciones4.jpg",
+      "instalaciones5.jpg",
+      "instalaciones6.jpg",
+      "instalaciones7.jpg",
+      "instalaciones8.jpg",
+      "instalaciones9.jpg"
+    ],
+    "nosotros": [
+      "quienessomos1.jpeg",
+      "quienessomos2.jpeg",
+      "quienessomos3.jpg",
+      "quienessomos4.jpg"
+    ],
+    "recursos": [
+      "Studyingadjectives.jpeg"
+    ]
+  },
+  "videos": []
+}
